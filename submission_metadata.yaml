@@ -1,0 +1,49 @@
+team_name: "TODO"
+
+primary_contact:
+  name: "TODO"
+  email: "TODO"
+  phone: "TODO"
+
+team_members:
+  - name: "TODO"
+    email: "TODO"
+    role: "TODO"
+
+github_repo: "https://github.com/TODO/TODO"
+sandbox_link: "TODO"
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission_final.csv"
+
+compute:
+  platform: "TODO"
+  cpu_cores: 0
+  ram_gb: 16
+  python_version: "3.11+"
+  os: "TODO"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "ChatGPT"
+
+ai_usage_summary: |
+  Used ChatGPT for architecture discussion, code drafting, debugging, and documentation.
+  The ranking step itself is deterministic, CPU-only, and makes no external API calls.
+
+methodology_summary: |
+  Deterministic evidence ranker for the Senior AI Engineer JD. It prioritizes production
+  search, retrieval, ranking, recommendation, candidate-JD matching, and ranking-evaluation
+  evidence from career history; caps skill evidence to reduce keyword stuffing; applies
+  behavior/logistics modifiers from Redrob signals; and penalizes impossible timelines,
+  zero-duration expert skills, nontechnical AI keyword profiles, and services-only histories.
+  The ranking step streams candidates and keeps the top 100 with a heap, requiring no GPU,
+  network calls, or third-party dependencies.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
